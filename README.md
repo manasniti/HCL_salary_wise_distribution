@@ -6,6 +6,27 @@ Every number on screen is computed from verified records in PostgreSQL. The appl
 
 ---
 
+## Live Demo
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://deptsalaryanalysis.streamlit.app/)
+
+**App:** https://deptsalaryanalysis.streamlit.app/
+**Source code:** https://github.com/manasniti/HCL_salary_wise_distribution
+
+## Tech stack
+
+| Layer | Tools |
+|---|---|
+| Frontend / UI | Streamlit, custom CSS theme |
+| Backend | Python 3.10+ |
+| Database | PostgreSQL, SQLAlchemy ORM, psycopg2 |
+| Data analysis | Pandas, NumPy |
+| Charts | Plotly |
+| Reports | ReportLab (PDF), OpenPyXL (Excel) |
+| Security | bcrypt password hashing, role-based access control, audit logging |
+| Deployment | Streamlit Community Cloud |
+
+---
 ## Features
 
 | Area | What it does |
@@ -235,5 +256,3 @@ Load several months, either with a `pay_period` column or one file per month, to
 | Upload limit in the uploader differs from the app’s limit | Keep `server.maxUploadSize` in `.streamlit/config.toml` in sync with `MAX_UPLOAD_MB`. |
 | Locked out | `python manage.py reset-password --email you@yourbank.com`, or have another admin use **Clear lockout**. |
 | You need tracebacks while developing | Set `showErrorDetails = "full"` in `.streamlit/config.toml`, and only locally. |
-#   H C L _ s a l a r y _ w i s e _ d i s t r i b u t i o n  
- 
